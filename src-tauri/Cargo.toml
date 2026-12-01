@@ -22,18 +22,21 @@ tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tauri-plugin-fs = "2"
-#tauri-plugin-notification = "2"
-tauri-plugin-notification = { git = "https://github.com/tchapgouv/tauri-plugins-workspace", branch = "feat/notification-desktop-onevent" }
+# Upstream 2.6.0+ (PR #3671) reports desktop notification actions (tap / action buttons)
+# via the `actionPerformed` event and `Notification::on_action`, so the tchapgouv fork
+# (feat/notification-desktop-onevent) is no longer needed.
+tauri-plugin-notification = "2"
 tauri-plugin-persisted-scope = "2"
 tauri-plugin-dialog = "2"
 seshat = { git = "https://github.com/tchapgouv/seshat.git", branch = "main_tchap", features = ["bundled-sqlcipher"] }
 thiserror = "2.0.11"
 anyhow = "1.0.97"
 uuid = "1.15.1"
-rand = "0.9.0"
 tauri-plugin-deep-link = "2"
 tauri-plugin-shell = "2"
-keyring = { version = "3.6.3", features = ["apple-native", "windows-native", "sync-secret-service"] }
+# keyring v4: the old apple-native/windows-native/sync-secret-service features are gone;
+# the default "v1" feature covers Keychain, Windows Credential Manager and Secret Service (zbus)
+keyring = "4"
 tauri-plugin-process = "2"
 tauri-plugin-store = "2"
 tauri-plugin-log = "2"
@@ -51,8 +54,8 @@ no-updater = []
 
 [target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
 tauri-plugin-autostart = "2"
-tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
-# Getting the PR https://github.com/tauri-apps/plugins-workspace/pull/3526
-# In order to have system proxy enabled for updater in official release
-tauri-plugin-updater = { git = "https://github.com/tauri-apps/plugins-workspace", branch = "v2" }
+tauri-plugin-single-instance = "2"
+# PR https://github.com/tauri-apps/plugins-workspace/pull/3526 (system proxy for the updater)
+# is merged upstream and enabled by default since tauri-plugin-updater 2.11.0
+tauri-plugin-updater = "2"
 tauri-plugin-window-state = "2"
