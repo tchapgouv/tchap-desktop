@@ -54,7 +54,7 @@ no-updater = []
 
 [target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
 tauri-plugin-autostart = "2"
-tauri-plugin-single-instance = "2"
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
 # PR https://github.com/tauri-apps/plugins-workspace/pull/3526 (system proxy for the updater)
 # is merged upstream and enabled by default since tauri-plugin-updater 2.11.0
 tauri-plugin-updater = "2"
