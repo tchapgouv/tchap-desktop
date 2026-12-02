@@ -42,6 +42,8 @@ tauri-plugin-store = "2"
 tauri-plugin-log = "2"
 # Release builds keep warn!/error! only, for every crate
 log = { version = "0.4", features = ["release_max_level_warn"] }
+#  libc version 0.2.191 is causing MacOS build failed because of our seshat dependency with nix updates
+libc = "=0.2.189"
 
 [features]
 # by default Tauri runs in production mode
