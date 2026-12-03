@@ -18,6 +18,7 @@
     "core:window:allow-set-overlay-icon",
     "core:window:allow-request-user-attention",
     "core:window:allow-show",
+    "core:window:allow-set-focus",
     "core:webview:default",
     "fs:default",
     "notification:default",
