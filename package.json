@@ -9,8 +9,8 @@
   },
   "tchapConfig": {
     "prod": {
-      "tchap-web_version": "4.23.1",
-      "tchap-web_archive_name": "tchap-4.23.1-prod-20261113.tar.gz",
+      "tchap-web_version": "4.24.0-rc.1",
+      "tchap-web_archive_name": "tchap-4.24.0-rc.1-prod-20261204.tar.gz",
       "tchap-web_github": {
         "branch": "main",
         "repo": "https://github.com/tchapgouv/tchap-web-v4"
