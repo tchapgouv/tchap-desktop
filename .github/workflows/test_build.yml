@@ -24,7 +24,7 @@ jobs:
     with:
       platform: ${{ matrix.platform }}
       args: ${{ matrix.args }}
-      env: dev
+      env: prod
       onPR: true
     secrets:
       TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
