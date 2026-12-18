@@ -1,6 +1,6 @@
 {
   "name": "tchap-desktop",
-  "version": "4.25.0",
+  "version": "4.25.1",
   "description": "",
   "main": "./scripts/index.ts",
   "scripts": {
@@ -9,24 +9,24 @@
   },
   "tchapConfig": {
     "prod": {
-      "tchap-web_version": "4.25.0",
-      "tchap-web_archive_name": "tchap-4.25.0-prod-20261217.tar.gz",
+      "tchap-web_version": "4.25.1",
+      "tchap-web_archive_name": "tchap-4.25.1-prod-20261218.tar.gz",
       "tchap-web_github": {
         "branch": "main",
         "repo": "https://github.com/tchapgouv/tchap-web-v4"
       }
     },
     "dev": {
-      "tchap-web_version": "4.25.0",
-      "tchap-web_archive_name": "tchap-4.25.0-dev-20261217.tar.gz",
+      "tchap-web_version": "4.25.1",
+      "tchap-web_archive_name": "tchap-4.25.1-dev-20261218.tar.gz",
       "tchap-web_github": {
         "branch": "develop_tchap",
         "repo": "https://github.com/tchapgouv/tchap-web-v4"
       }
     },
     "preprod": {
-      "tchap-web_version": "4.25.0",
-      "tchap-web_archive_name": "tchap-4.25.0-preprod-20261217.tar.gz",
+      "tchap-web_version": "4.25.1",
+      "tchap-web_archive_name": "tchap-4.25.1-preprod-20261218.tar.gz",
       "tchap-web_github": {
         "branch": "develop_tchap",
         "repo": "https://github.com/tchapgouv/tchap-web-v4"
